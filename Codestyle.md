@@ -11,6 +11,9 @@
 - Link your pull request to an issue, a pull request should solve only 1 issue, if you want solve 2 issues you should do 2 separate pull requests.
 - Breakdown large pull request to smaller ones.
 - Add types in your code.
+- Remove console.log.
+- Avoid code duplicate.
+- The less code you use the better is it.
 
 **Good to have**
 
