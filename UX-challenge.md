@@ -28,4 +28,9 @@ The goal of this challenge is to create a clear, user-friendly, and visually app
 
 Note: You can use existing design elements from the platform, but feel free to make changes and improvements as needed to meet the requirements of the challenge.
 
+#### Resources
+
+Calibre: [Calibre.zip](https://github.com/snapshot-labs/guidebook/files/10731864/Calibre.zip)  
+Space Mono: https://fonts.google.com/specimen/Space+Mono
+
 Good luck!
