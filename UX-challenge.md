@@ -22,10 +22,9 @@ The goal of this challenge is to create a clear, user-friendly, and visually app
   - Space profile with: name, about and website.
   - Network selector with StarkNet and Ethereum as option.
   - Voting settings with: voting delay, min and max voting duration, proposal threshold and quorum.
-  - Authenticator selector with: Vanilla and Ethereum signature.
-  - Voting strategies with: Vanilla and Single slot proof strategies.
-  - Execution strategies with: Vanilla and Zodiac.
-  - Space voting rules
+  - Authenticator selector with: "Vanilla" and "Ethereum signature".
+  - Voting strategies with: "Vanilla" and "Single slot proof" strategies.
+  - Execution strategies with: "Vanilla" and "Zodiac".
 
 Note: You can use existing design elements from the platform, but feel free to make changes and improvements as needed to meet the requirements of the challenge.
 
