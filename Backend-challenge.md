@@ -3,7 +3,7 @@
 #### Objective
 
 - The candidate will build a simple API that takes a timestamp in seconds as an input and returns the closest Ethereum block number that was created after the input timestamp.
-- The solution should return a block number as fast as possible, current implementation take from 1 to 2 second to resolve, you should aim for this range or faster.
+- The solution should return a block number as fast as possible, you should aim for a 1 to 2 second time to resolve.
 
 #### Before you start
 
