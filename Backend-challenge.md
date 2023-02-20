@@ -1,5 +1,3 @@
-# 
-
 ## Challenge: **Ethereum block number lookup API**
 
 ### Objective
