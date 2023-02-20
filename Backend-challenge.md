@@ -5,6 +5,10 @@
 - The candidate will build a simple API that takes a timestamp in seconds as an input and returns the closest Ethereum block number that was created after the input timestamp.
 - The solution should return a block number as fast as possible, current implementation take from 1 to 2 second to resolve, you should aim for this range or faster.
 
+#### Before you start
+
+- Check our codestyle here: https://github.com/snapshot-labs/guidebook/wiki/Codestyle
+
 #### Task
 
 - Use **TypeScript** and **Express.js** to build an API that accepts a timestamp in seconds as input.
