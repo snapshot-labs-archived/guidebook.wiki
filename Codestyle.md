@@ -14,6 +14,8 @@
 - Add types in your code.
 - Remove console.log.
 - Avoid code duplicate.
+- Use "Sentence case" for text on UI, not "Title Case".
+- Use official casing for trademarks, do: WalletConnect, GitHub, don't do: Wallet Connect, Github.
 - Simpler is better, avoid adding extra complexity.
 - The less code you use the better is it.
 
