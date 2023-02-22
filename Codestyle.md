@@ -32,8 +32,13 @@
     - **cACK** (Concept ACK) Agree with the concept, but haven’t reviewed the changes.
     - **utACK** (UnTested ACKnowledgment) Reviewed and agree with the code changes but haven't actually tested them.
     - **tACK** (Tested ACKnowledgment) Reviewed the code changes and have verified the functionality or bug fix.
-- Provide constructive feedback
-- Be precise about what needs to be improved
+- Provide constructive feedback.
+- Be precise about what needs to be improved.
+
+**Good to have**
+
+- Propose ways to make the code simpler.
+- Propose ways to make code smaller.
 
 Learn more here [https://www.freecodecamp.org/news/what-do-cryptic-github-comments-mean-9c1912bcc0a4/](https://www.freecodecamp.org/news/what-do-cryptic-github-comments-mean-9c1912bcc0a4/)
 
