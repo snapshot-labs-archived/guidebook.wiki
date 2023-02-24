@@ -2,4 +2,5 @@ The challenge is to build a simple interface for Snapshot.
 
 ### Learn more
 
-- https://docs.snapshot.org
+Codestyle: https://github.com/snapshot-labs/guidebook/wiki/Codestyle  
+Documentation: https://docs.snapshot.org
