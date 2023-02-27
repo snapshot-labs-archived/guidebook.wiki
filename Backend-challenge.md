@@ -3,7 +3,7 @@
 #### Objective
 
 - The candidate will build a simple API that takes a timestamp in seconds as an input and returns the closest Ethereum block number that was created after the input timestamp.
-- The solution should return a block number as fast as possible, you should aim for a 1 to 2 second time to resolve.
+- The solution should return a block number <b>as fast as possible</b>, you should aim for a 1 to 2 second time to resolve.
 
 #### Before you start
 
@@ -14,6 +14,7 @@
 - Use **TypeScript** and **Express.js** to build an API that accepts a timestamp in seconds as input.
 - Using **Ethers.js** the API should query the Ethereum blockchain with the function `getBlock` and return the closest block number that was right after the input timestamp.
 - Create a new Github repository with a PR or a README documenting the implemented solution.
+- You should use the JSON-RPC node at `https://rpc.brovider.xyz/1`.
 
 #### Rationale
 
