@@ -47,4 +47,5 @@ Learn more here [https://www.freecodecamp.org/news/what-do-cryptic-github-commen
 ## Merge a pull request
 
 - When a change go live make sure to be available in next few hours and monitor our support channel in case an issue is found.
+- Delete the branch.
 - Update and merge changes to our documentation if something changed.
