@@ -36,6 +36,7 @@
     - **tACK** (Tested ACKnowledgment) Reviewed the code changes and have verified the functionality or bug fix.
 - Provide constructive feedback.
 - Be precise about what needs to be improved.
+- Always try to test changes, use utACK in last resort.
 
 **Good to have**
 
