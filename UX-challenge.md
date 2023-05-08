@@ -5,8 +5,8 @@ The goal of this challenge is to create a clear, user-friendly, and visually app
 #### Before you start
 
 - Familiarize yourself with Snapshot X by reading the documentation at https://docs.snapshotx.xyz
-- Explore the current Snapshot X UI at: https://testnet.snapshotx.xyz
-- Try the current page to create a space that need to be redesigned: https://testnet.snapshotx.xyz/#/create
+- Explore the current Snapshot X UI at: https://snapshotx.xyz
+- Try the current page to create a space that need to be redesigned: https://snapshotx.xyz/#/create
 
 #### Deliverables
 
