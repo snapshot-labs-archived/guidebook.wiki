@@ -9,7 +9,7 @@ page that allows users to discover potential delegates and delegate their voting
 
 - Familiarize yourself with Snapshot X by reading the documentation at [https://docs.snapshotx.xyz/](https://docs.snapshotx.xyz/)
 - Explore the current Snapshot X UI at: [https://snapshotx.xyz/](https://snapshotx.xyz/)
-- Try the current delegation page: [https://snapshotx.xyz/#/create](https://snapshotx.xyz/#/create)
+- Try the current delegation page: [https://snapshotx.xyz/#/gor:0x5acb7858d0441f618fa25cd81dd1b22d1ed90876/delegates)
 
 ### Deliverables
 
