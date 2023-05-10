@@ -19,10 +19,9 @@ page that allows users to discover potential delegates and delegate their voting
 ### Requirements
 
 - The design should be visually appealing and consistent with the overall look and feel of the interface.
-- The portal page should be easy to understand and use, with clear instructions and error messages.
+- The delegation portal page should be easy to understand and use, with clear instructions and error messages.
 - The page should be mobile-friendly and responsive to different screen sizes.
-- Portal style: it should look like a discovery page showing the top delegates in card components.
-- Delegate cards: delegate data to be shown in cards, similar to what boardroom is using [https://boardroom.io/ens/delegates](https://boardroom.io/ens/delegates) (please don't use their design as a reference, as it is not our target). Data to include in the card:
+- Delegate data to be shown in the UI:
     - Delegate statement
     - Profile picture
     - ENS/address
@@ -31,18 +30,13 @@ page that allows users to discover potential delegates and delegate their voting
     - Total votes submitted in that space
     - Total proposals raised in that space
     - % of VP w.r.t. total available VP
-    - Local button to delegate directly
 - Other elements:
     - Search bar to find specific delegates
-    - Ability to sort cards, according to e.g.:
+    - Ability to sort delegates, according to e.g.:
         - “Most voting power”
         - “Most delegators”
         - “Most proposals”
         - “Most votes”
-    - Global-scope button, where user can click any time to go into the delegate modal with empty forms.
-    - Delegation modal: accessible through either the local or global delegate buttons
-        - if accessed through local button, then form is pre-filled with delegates address/ENS and space
-        - if accessed through global button, address is empty in the form and space filled.
 
 Note: You can use existing design elements from the platform, but feel free to make changes and improvements as needed to meet the requirements of the challenge.
 
