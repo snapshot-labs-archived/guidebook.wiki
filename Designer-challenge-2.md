@@ -15,6 +15,7 @@ page that allows users to discover potential delegates and delegate their voting
 
 - A high-fidelity wireframe or mockup of the redesigned delegation portal page
 - A brief explanation of your design decisions and how they address the goals of the challenge
+- We believe it shouldn’t take more than 6 hours tops, once you get started.
 
 ### Requirements
 
